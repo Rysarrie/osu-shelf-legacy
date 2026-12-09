@@ -53,7 +53,8 @@ pub const RELEASES_URL: &str =
     "https://api.github.com/repos/Rysarrie/osu-shelf-legacy/releases/latest";
 /// Full release list (newest first); used when the prerelease channel is opted
 /// in, since `/releases/latest` excludes prereleases and drafts.
-pub const RELEASES_LIST_URL: &str = "https://api.github.com/repos/Rysarrie/osu-shelf-legacy/releases";
+pub const RELEASES_LIST_URL: &str =
+    "https://api.github.com/repos/Rysarrie/osu-shelf-legacy/releases";
 /// Sent with map downloads and with requests to the mirrors, osu!Collector,
 /// nzbasic and the osu! API, so whoever runs them can tell which app is asking
 /// and where to find it.
