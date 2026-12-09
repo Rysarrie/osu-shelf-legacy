@@ -1,4 +1,4 @@
-This project is now named osu-shelf-legacy. It is the existing desktop and terminal application, with its history and licence notices preserved. The separate new osu-shelf application is being developed privately. Existing downloaded copies keep their previous name until you replace them. Do not install a new application's binary as an automatic update to this one.
+This project is now named osu-shelf-legacy. It is the existing desktop and terminal application, with its history and licence notices preserved. Existing downloaded copies keep their previous name until you replace them. Do not install another application's binary as an automatic update to this one.
 
 <div align="center">
 
@@ -51,7 +51,7 @@ The apps aren't signed with a paid certificate, so the first start shows a warni
 
 **Terminal app:** historical binaries are available on the [v0.6.0 release page](https://github.com/Rysarrie/osu-shelf-legacy/releases/tag/v0.6.0). Their file names and installed command are still `osu-shelf`, not `osu-shelf-legacy`.
 
-The one-line installers and Arch package instructions are paused during the repository changeover. The current scripts and package recipe still fetch from the old repository address, which now belongs to the separate private new application. Changing only the script URL would not fix that. Do not use those installers or the terminal app's automatic update command until a matching legacy update is ready.
+The one-line installers and Arch package instructions are paused during the repository changeover. Do not use those installers or the terminal app's automatic update command until a matching legacy update is ready.
 
 The [legacy wiki](https://github.com/Rysarrie/osu-shelf-legacy/wiki) is retained for reference, but its installation and update instructions also need the repository changeover. This README correction does not change an installed app, script, package or release.
 
