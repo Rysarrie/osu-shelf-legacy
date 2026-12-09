@@ -51,8 +51,6 @@ The apps aren't signed with a paid certificate, so the first start shows a warni
 
 **Terminal app:** historical binaries are available on the [v0.6.0 release page](https://github.com/Rysarrie/osu-shelf-legacy/releases/tag/v0.6.0). Their file names and installed command are still `osu-shelf`, not `osu-shelf-legacy`.
 
-The one-line installers and Arch package instructions are paused during the repository changeover. Do not use those installers or the terminal app's automatic update command until a matching legacy update is ready.
-
 The [legacy wiki](https://github.com/Rysarrie/osu-shelf-legacy/wiki) is retained for reference, but its installation and update instructions also need the repository changeover. This README correction does not change an installed app, script, package or release.
 
 ## Desktop app
