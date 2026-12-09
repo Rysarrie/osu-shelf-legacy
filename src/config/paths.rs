@@ -12,8 +12,8 @@ use std::{
 
 /// Tauri's identifier before and after the rename; its config/data folders live
 /// beside the app's own ones and are copied too.
-const LEGACY_IDENTIFIER: &str = "io.github.desirethings.osu-collect";
-const IDENTIFIER: &str = "io.github.desirethings.osu-shelf";
+const LEGACY_IDENTIFIER: &str = "io.github.rysarrie.osu-collect";
+const IDENTIFIER: &str = "io.github.rysarrie.osu-shelf";
 
 /// Written into a legacy folder after its copy finishes, so deleting the new
 /// folder later cannot silently re-import stale data.

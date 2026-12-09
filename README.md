@@ -13,7 +13,7 @@ This project is now named osu-shelf-legacy. It is the existing desktop and termi
 osu-shelf downloads every map in an [osu!collector](https://osucollector.com) collection from public beatmap mirrors, switching mirrors when one is busy or down. It also writes a `collection.db`, so the collection itself shows up in osu!, not just the maps. You can check a collection again later and fetch only what's new.
 
 > [!NOTE]
-> **This is a personal fork** of [uwuclxdy/osu-collect](https://github.com/uwuclxdy/osu-collect), maintained by DesireThings. It adds a desktop app and a one-step osu!lazer import for any number of collections, and it never asks for your osu! login. Upstream isn't responsible for anything here.
+> **This is a personal fork** of [uwuclxdy/osu-collect](https://github.com/uwuclxdy/osu-collect), maintained by Rysarrie. It adds a desktop app and a one-step osu!lazer import for any number of collections, and it never asks for your osu! login. Upstream isn't responsible for anything here.
 >
 > osu-shelf is an unofficial community tool. It isn't made, endorsed or supported by ppy (the makers of osu!) or by osu!Collector; their names are used only to say what it works with.
 
@@ -29,17 +29,17 @@ osu-shelf downloads every map in an [osu!collector](https://osucollector.com) co
 - **Desktop app:** three steps (set up, add collections, import), plus finding maps by stars, mapper and more, and updating the collections you downloaded, with buttons and text boxes and plain-language messages. See [Desktop app](#desktop-app).
 - **Every collection into osu!lazer in one go:** however many collections you download, lazer imports them all, maps and collections, in a single pass of its setup wizard.
 - **No account needed:** paste a collection link and go.
-- **Nine mirrors with failover:** when a mirror rate-limits, the map waits and retries while the rest keep downloading. You can also skip the stuck ones and fetch them later. See [Mirrors](https://github.com/DesireThings/osu-shelf-legacy/wiki/Mirrors).
+- **Nine mirrors with failover:** when a mirror rate-limits, the map waits and retries while the rest keep downloading. You can also skip the stuck ones and fetch them later. See [Mirrors](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Mirrors).
 - **A real collection:** a verified `collection.db` next to the maps.
 - **Keep collections up to date:** check a downloaded collection again and fetch only new or missing maps.
-- **Find maps without a collection:** search by per-difficulty criteria through the osu! API or nzbasic's community database. See [Finding maps](https://github.com/DesireThings/osu-shelf-legacy/wiki/Finding-Maps).
+- **Find maps without a collection:** search by per-difficulty criteria through the osu! API or nzbasic's community database. See [Finding maps](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Finding-Maps).
 
 ## Installation
 
 > [!NOTE]
-> osu-shelf is in early access (version 0.x). The Windows and macOS desktop installers are built and checked automatically but haven't been run on a real Windows PC or Mac yet; please [open an issue](https://github.com/DesireThings/osu-shelf-legacy/issues) if one doesn't work.
+> osu-shelf is in early access (version 0.x). The Windows and macOS desktop installers are built and checked automatically but haven't been run on a real Windows PC or Mac yet; please [open an issue](https://github.com/Rysarrie/osu-shelf-legacy/issues) if one doesn't work.
 
-**Desktop app:** download the file for your system from the [historical v0.6.0 release](https://github.com/DesireThings/osu-shelf-legacy/releases/tag/v0.6.0):
+**Desktop app:** download the file for your system from the [historical v0.6.0 release](https://github.com/Rysarrie/osu-shelf-legacy/releases/tag/v0.6.0):
 
 | System | File |
 |---|---|
@@ -49,11 +49,11 @@ osu-shelf downloads every map in an [osu!collector](https://osucollector.com) co
 
 The apps aren't signed with a paid certificate, so the first start shows a warning: on Windows, **More info → Run anyway**; on macOS, **System Settings → Privacy & Security → Open Anyway**. The desktop app doesn't update itself yet; install a new version over the old one.
 
-**Terminal app:** historical binaries are available on the [v0.6.0 release page](https://github.com/DesireThings/osu-shelf-legacy/releases/tag/v0.6.0). Their file names and installed command are still `osu-shelf`, not `osu-shelf-legacy`.
+**Terminal app:** historical binaries are available on the [v0.6.0 release page](https://github.com/Rysarrie/osu-shelf-legacy/releases/tag/v0.6.0). Their file names and installed command are still `osu-shelf`, not `osu-shelf-legacy`.
 
 The one-line installers and Arch package instructions are paused during the repository changeover. The current scripts and package recipe still fetch from the old repository address, which now belongs to the separate private new application. Changing only the script URL would not fix that. Do not use those installers or the terminal app's automatic update command until a matching legacy update is ready.
 
-The [legacy wiki](https://github.com/DesireThings/osu-shelf-legacy/wiki) is retained for reference, but its installation and update instructions also need the repository changeover. This README correction does not change an installed app, script, package or release.
+The [legacy wiki](https://github.com/Rysarrie/osu-shelf-legacy/wiki) is retained for reference, but its installation and update instructions also need the repository changeover. This README correction does not change an installed app, script, package or release.
 
 ## Desktop app
 
@@ -67,7 +67,7 @@ The [legacy wiki](https://github.com/DesireThings/osu-shelf-legacy/wiki) is reta
 
 **Update collections** checks the collections you downloaded for maps added on osu!collector since and downloads only those; map sets you deleted from osu! stay left out unless you pick them again.
 
-**Settings** covers mirrors (on/off, order, your own mirror links), download options and your own osu! API app. Full guide: [Desktop app](https://github.com/DesireThings/osu-shelf-legacy/wiki/Desktop-App).
+**Settings** covers mirrors (on/off, order, your own mirror links), download options and your own osu! API app. Full guide: [Desktop app](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Desktop-App).
 
 ## Terminal app
 
@@ -75,7 +75,7 @@ The [legacy wiki](https://github.com/DesireThings/osu-shelf-legacy/wiki) is reta
 osu-shelf
 ```
 
-Paste a collection link, pick a folder, press <kbd>↵</kbd>. The get maps tab has two more sources: **find** searches maps by criteria, with no collection needed; **update** checks collections you downloaded and fetches only what's missing. Press <kbd>?</kbd> in the app for every key. Guides: [Usage](https://github.com/DesireThings/osu-shelf-legacy/wiki/Usage), [Finding maps](https://github.com/DesireThings/osu-shelf-legacy/wiki/Finding-Maps), [Updating collections](https://github.com/DesireThings/osu-shelf-legacy/wiki/Updating-Collections), [Keybindings](https://github.com/DesireThings/osu-shelf-legacy/wiki/Keybindings).
+Paste a collection link, pick a folder, press <kbd>↵</kbd>. The get maps tab has two more sources: **find** searches maps by criteria, with no collection needed; **update** checks collections you downloaded and fetches only what's missing. Press <kbd>?</kbd> in the app for every key. Guides: [Usage](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Usage), [Finding maps](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Finding-Maps), [Updating collections](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Updating-Collections), [Keybindings](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Keybindings).
 
 ## Importing into osu!
 
@@ -99,7 +99,7 @@ Drag the downloaded `.osz` files into osu!, then merge each folder's `collection
 
 </details>
 
-More detail: [Importing into osu!](https://github.com/DesireThings/osu-shelf-legacy/wiki/Importing-into-osu).
+More detail: [Importing into osu!](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Importing-into-osu).
 
 ## Configuration
 
@@ -111,12 +111,12 @@ Both apps share one optional config file. The desktop app's Settings page and th
 | macOS | `~/Library/Application Support/osu-shelf/config.toml` |
 | Windows | `%APPDATA%\osu-shelf\config.toml` |
 
-See [config.toml.example](config.toml.example) and [Configuration](https://github.com/DesireThings/osu-shelf-legacy/wiki/Configuration).
+See [config.toml.example](config.toml.example) and [Configuration](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Configuration).
 
 ## FAQ
 
 **Do I need an osu! account?**
-Not to download collections: osu-shelf never asks for your osu! login. Only the terminal app's find, when it searches through the osu! API, needs an API app of your own, which you make on your osu! account page; see [Finding maps](https://github.com/DesireThings/osu-shelf-legacy/wiki/Finding-Maps#your-osu-api-app).
+Not to download collections: osu-shelf never asks for your osu! login. Only the terminal app's find, when it searches through the osu! API, needs an API app of your own, which you make on your osu! account page; see [Finding maps](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Finding-Maps#your-osu-api-app).
 
 **Where do the maps come from?**
 The collection's details come from osu!Collector; the maps come from public beatmap mirrors, not from osu!'s servers. Which mirrors, and in what order, is up to you in the settings.
@@ -132,13 +132,13 @@ Yes, the [osu!Collector desktop client](https://osucollector.com/app). Its subsc
 
 ## Documentation
 
-The full guide is the [osu-shelf wiki](https://github.com/DesireThings/osu-shelf-legacy/wiki). Its pages live in [`wiki/`](wiki/) in this repository and are copied to the GitHub wiki automatically, so if a wiki link doesn't work yet, read the same page in [`wiki/`](wiki/Home.md).
+The full guide is the [osu-shelf wiki](https://github.com/Rysarrie/osu-shelf-legacy/wiki). Its pages live in [`wiki/`](wiki/) in this repository and are copied to the GitHub wiki automatically, so if a wiki link doesn't work yet, read the same page in [`wiki/`](wiki/Home.md).
 
 ## Help and community
 
 - **Chat and quick help:** the [Discord server](https://discord.gg/qTFvdSM2f7).
-- **Questions and ideas:** [GitHub Discussions](https://github.com/DesireThings/osu-shelf-legacy/discussions), where answers stay findable.
-- **Bugs and feature requests:** [the legacy issue tracker](https://github.com/DesireThings/osu-shelf-legacy/issues).
+- **Questions and ideas:** [GitHub Discussions](https://github.com/Rysarrie/osu-shelf-legacy/discussions), where answers stay findable.
+- **Bugs and feature requests:** [the legacy issue tracker](https://github.com/Rysarrie/osu-shelf-legacy/issues).
 - **Contributing:** see [CONTRIBUTING.md](CONTRIBUTING.md). Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 - **Security problems:** report them privately, as described in [SECURITY.md](SECURITY.md).
 

@@ -7,7 +7,7 @@ body:
       value: |
         This is a one-person hobby project, so every idea gets read but not every idea gets built. Describing the problem you're trying to solve helps most.
 
-        Not sure it's a good idea yet? Float it in [Discussions (Ideas)](https://github.com/DesireThings/osu-shelf/discussions/categories/ideas) or on [Discord](https://discord.gg/qTFvdSM2f7) first.
+        Not sure it's a good idea yet? Float it in [Discussions (Ideas)](https://github.com/Rysarrie/osu-shelf-legacy/discussions/categories/ideas) or on [Discord](https://discord.gg/qTFvdSM2f7) first.
   - type: dropdown
     id: app
     attributes:

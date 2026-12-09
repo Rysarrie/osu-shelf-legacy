@@ -3,7 +3,7 @@
   "productName": "osu-shelf",
   "mainBinaryName": "osu-shelf-gui",
   "version": "0.6.0",
-  "identifier": "io.github.desirethings.osu-shelf",
+  "identifier": "io.github.rysarrie.osu-shelf",
   "build": {
     "beforeDevCommand": "pnpm dev",
     "devUrl": "http://localhost:1420",
@@ -27,9 +27,9 @@
   "bundle": {
     "active": true,
     "targets": ["appimage", "deb"],
-    "publisher": "DesireThings",
-    "copyright": "Copyright (c) 2026 uwuclxdy, DesireThings",
-    "homepage": "https://github.com/DesireThings/osu-shelf",
+    "publisher": "Rysarrie",
+    "copyright": "Copyright (c) 2026 uwuclxdy, Rysarrie",
+    "homepage": "https://github.com/Rysarrie/osu-shelf-legacy",
     "category": "Utility",
     "shortDescription": "Download osu!collector collections and import them into osu!",
     "longDescription": "Downloads beatmap collections from osu!collector through community mirrors and imports them, collections included, into osu!lazer or osu! stable. Unofficial; not made by ppy or osu!Collector.",

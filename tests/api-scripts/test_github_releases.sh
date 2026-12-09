@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# tests: GitHub releases API - GET /repos/DesireThings/osu-shelf/releases/latest
+# tests: GitHub releases API - GET /repos/Rysarrie/osu-shelf-legacy/releases/latest
 # rust source: src/auto_update.rs, src/config/constants.rs (RELEASES_URL)
 # model: ReleaseResponse { name, tag_name, assets: [{ name, browser_download_url }] }
 
@@ -7,7 +7,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$SCRIPT_DIR/common.sh"
 
-URL="https://api.github.com/repos/DesireThings/osu-shelf/releases/latest"
+URL="https://api.github.com/repos/Rysarrie/osu-shelf-legacy/releases/latest"
 
 echo "=== GitHub releases API: GET $URL ==="
 

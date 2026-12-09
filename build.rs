@@ -168,7 +168,7 @@ fn emit_licences() {
     text.push_str(
         "This build doesn't include the licences of its dependencies. Each release\n\
          lists them in THIRD-PARTY-LICENSES.txt:\n\
-         https://github.com/DesireThings/osu-shelf/releases\n",
+         https://github.com/Rysarrie/osu-shelf-legacy/releases\n",
     );
     fs::write(&out, text).unwrap();
 }

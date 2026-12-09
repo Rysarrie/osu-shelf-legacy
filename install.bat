@@ -10,7 +10,7 @@ setlocal enableextensions disabledelayedexpansion
 :: quote in a folder name cannot break a command. Paths in messages printed
 :: inside ( ) blocks are quoted, so a ")" in a folder name cannot end the block.
 
-set "REPO=DesireThings/osu-shelf"
+set "REPO=Rysarrie/osu-shelf-legacy"
 set "API_URL=https://api.github.com/repos/%REPO%/releases/latest"
 set "ASSET_NAME=osu-shelf-windows-x64.exe"
 set "INSTALL_DIR=%LOCALAPPDATA%\Programs\osu-shelf"
@@ -249,9 +249,9 @@ if "%UNVER:~0,1%"=="v" set "UNVER=%UNVER:~1%"
 reg add "%UNKEY%" /v DisplayName          /t REG_SZ   /d "osu-shelf (terminal app)" /f >nul
 reg add "%UNKEY%" /v DisplayVersion        /t REG_SZ   /d "%UNVER%" /f >nul
 reg add "%UNKEY%" /v DisplayIcon           /t REG_SZ   /d "%INSTALL_BIN%" /f >nul
-reg add "%UNKEY%" /v Publisher             /t REG_SZ   /d "DesireThings" /f >nul
+reg add "%UNKEY%" /v Publisher             /t REG_SZ   /d "Rysarrie" /f >nul
 reg add "%UNKEY%" /v InstallLocation       /t REG_SZ   /d "%INSTALL_DIR%" /f >nul
-reg add "%UNKEY%" /v URLInfoAbout          /t REG_SZ   /d "https://github.com/DesireThings/osu-shelf" /f >nul
+reg add "%UNKEY%" /v URLInfoAbout          /t REG_SZ   /d "https://github.com/Rysarrie/osu-shelf-legacy" /f >nul
 reg add "%UNKEY%" /v UninstallString       /t REG_SZ   /d "powershell -NoProfile -ExecutionPolicy Bypass -File \"%INSTALL_DIR%\uninstall.ps1\"" /f >nul
 reg add "%UNKEY%" /v QuietUninstallString  /t REG_SZ   /d "powershell -NoProfile -ExecutionPolicy Bypass -File \"%INSTALL_DIR%\uninstall.ps1\"" /f >nul
 reg add "%UNKEY%" /v NoModify              /t REG_DWORD /d 1 /f >nul

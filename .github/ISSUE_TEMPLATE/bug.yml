@@ -7,9 +7,9 @@ body:
       value: |
         Thanks for taking the time. A few details make a bug much quicker to fix.
 
-        - **Questions or "how do I…?"** go in [Discussions](https://github.com/DesireThings/osu-shelf/discussions/categories/q-a) or on [Discord](https://discord.gg/qTFvdSM2f7), not here.
-        - **Security problems:** please don't post them here. Use the [private report form](https://github.com/DesireThings/osu-shelf/security/advisories/new).
-        - **Behaviour problems with a person** (in the project or the Discord server) are handled through a private ticket on Discord. See the [Code of Conduct](https://github.com/DesireThings/osu-shelf/blob/main/CODE_OF_CONDUCT.md).
+        - **Questions or "how do I…?"** go in [Discussions](https://github.com/Rysarrie/osu-shelf-legacy/discussions/categories/q-a) or on [Discord](https://discord.gg/qTFvdSM2f7), not here.
+        - **Security problems:** please don't post them here. Use the [private report form](https://github.com/Rysarrie/osu-shelf-legacy/security/advisories/new).
+        - **Behaviour problems with a person** (in the project or the Discord server) are handled through a private ticket on Discord. See the [Code of Conduct](https://github.com/Rysarrie/osu-shelf-legacy/blob/main/CODE_OF_CONDUCT.md).
   - type: dropdown
     id: app
     attributes:
@@ -76,7 +76,7 @@ body:
       description: |
         Optional, but helpful. Screenshots can go straight in here.
 
-        Log files only exist if logging is switched on (`[logging]` in `config.toml`, see the [Configuration page](https://github.com/DesireThings/osu-shelf/wiki/Configuration)). If you have one, paste the relevant lines.
+        Log files only exist if logging is switched on (`[logging]` in `config.toml`, see the [Configuration page](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Configuration)). If you have one, paste the relevant lines.
 
         **Never paste `auth.json`** or anything containing an API secret or token.
   - type: checkboxes

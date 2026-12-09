@@ -20,7 +20,7 @@ fn cli_version_starts_with_the_bare_version_line() {
 fn cli_version_and_help_show_the_legal_notices() {
     for text in [version_text(), help_text()] {
         for notice in [
-            "Copyright (C) 2026 DesireThings",
+            "Copyright (C) 2026 Rysarrie",
             "GNU GPL version 3 or later",
             "free to change and redistribute",
             "NO WARRANTY",
@@ -40,7 +40,7 @@ fn cli_help_still_lists_the_commands() {
 
 #[test]
 fn cli_licences_embed_the_licence_texts() {
-    assert!(LICENCES.contains("Copyright (C) 2026 DesireThings"));
+    assert!(LICENCES.contains("Copyright (C) 2026 Rysarrie"));
     assert!(LICENCES.contains("GNU GENERAL PUBLIC LICENSE"));
     assert!(LICENCES.contains("Copyright (c) 2026 uwuclxdy"));
 }
