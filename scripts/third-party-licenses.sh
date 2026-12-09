@@ -61,7 +61,7 @@ rule='==========================================================================
     cat "$root/LICENSE"
     printf '\n%s\nCode kept from osu-collect and osu-downloader: MIT OR Apache-2.0 (the MIT\n' "$rule"
     printf 'notice is below; LICENSE-APACHE is in the source repository,\n'
-    printf 'https://github.com/DesireThings/osu-shelf)\n%s\n\n' "$rule"
+    printf 'https://github.com/Rysarrie/osu-shelf-legacy)\n%s\n\n' "$rule"
     cat "$root/LICENSE-MIT"
     printf '\n'
 } > "$out"

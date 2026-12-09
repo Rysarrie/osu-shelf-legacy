@@ -69,7 +69,7 @@ Reports about something that happened on GitHub work the same way: say where it
 happened and link to it.
 
 Security vulnerabilities are not conduct reports. Please use the
-[private security report form](https://github.com/DesireThings/osu-shelf/security/advisories/new)
+[private security report form](https://github.com/Rysarrie/osu-shelf-legacy/security/advisories/new)
 instead (see [SECURITY.md](SECURITY.md)).
 
 The server keeps records so that moderation can be fair and consistent, and the
@@ -128,8 +128,8 @@ community.
 
 ## Who's who
 
-The project is run by DesireThings. On Discord that's `desire_things` (nickname
-Remi). This is so you know who's who, not a way to report anything: reports go
+The project is run by Rysarrie. On Discord that's `rysarrie` (nickname
+Rysarrie). This is so you know who's who, not a way to report anything: reports go
 in a ticket, as above.
 
 ## Attribution

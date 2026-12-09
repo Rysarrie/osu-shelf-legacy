@@ -3,10 +3,10 @@ name = "osu-shelf"
 version = "0.6.0"
 edition = "2024"
 rust-version = "1.90"
-authors = ["uwuclxdy", "DesireThings"]
+authors = ["uwuclxdy", "Rysarrie"]
 description = "Download osu!collector collections and import them into osu! (desktop and terminal app)"
 license = "GPL-3.0-or-later"
-repository = "https://github.com/DesireThings/osu-shelf"
+repository = "https://github.com/Rysarrie/osu-shelf-legacy"
 autotests = false
 
 [[bin]]

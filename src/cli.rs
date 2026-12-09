@@ -17,7 +17,7 @@ License GPLv3+: GNU GPL version 3 or later <https://www.gnu.org/licenses/gpl.htm
 This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 Run `osu-shelf --licences` for the licence text and third-party licences.
-Source code: https://github.com/DesireThings/osu-shelf";
+Source code: https://github.com/Rysarrie/osu-shelf-legacy";
 
 #[derive(Debug)]
 pub struct UpdateCollectionsArgs {

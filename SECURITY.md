@@ -3,7 +3,7 @@
 ## Reporting a problem
 
 Please don't open a public issue for a security problem. Report it privately
-instead, through [GitHub's private vulnerability reporting](https://github.com/DesireThings/osu-shelf/security/advisories/new)
+instead, through [GitHub's private vulnerability reporting](https://github.com/Rysarrie/osu-shelf-legacy/security/advisories/new)
 (the **Report a vulnerability** button on the repository's Security tab).
 
 Say what you found, how to reproduce it, and which version you used

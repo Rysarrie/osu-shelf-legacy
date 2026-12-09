@@ -428,9 +428,9 @@
     <h2>About</h2>
     <p>osu-shelf {version}</p>
     <p class="muted small">
-      Unofficial tool, not made by ppy (osu!) or osu!Collector. Copyright (C) 2026 DesireThings.
+      Unofficial tool, not made by ppy (osu!) or osu!Collector. Copyright (C) 2026 Rysarrie.
       Free software under GPL-3.0-or-later, which lets you share and change it, with no
-      warranty; source code at github.com/DesireThings/osu-shelf.
+      warranty; source code at github.com/Rysarrie/osu-shelf-legacy.
     </p>
     <button class="secondary" onclick={toggleLicences}>
       {showLicences ? "Hide" : "Show"} licences

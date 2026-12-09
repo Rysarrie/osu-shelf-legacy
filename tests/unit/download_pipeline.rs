@@ -1709,7 +1709,7 @@ async fn downloads_tell_the_mirror_which_app_is_asking() {
     assert_eq!(
         USER_AGENT,
         format!(
-            "osu-shelf/{} (+https://github.com/DesireThings/osu-shelf)",
+            "osu-shelf/{} (+https://github.com/Rysarrie/osu-shelf-legacy)",
             env!("CARGO_PKG_VERSION")
         )
     );

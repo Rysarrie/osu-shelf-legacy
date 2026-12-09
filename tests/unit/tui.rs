@@ -609,7 +609,7 @@ fn config_render_keeps_the_legal_notice_at_every_scroll_position() {
         app.config.focus = focus;
         let output = render_app(&app, 80, 24);
         for notice in [
-            "Copyright (C) 2026 DesireThings",
+            "Copyright (C) 2026 Rysarrie",
             "GPL-3.0-or-later",
             "NO WARRANTY",
             "free to share and change",

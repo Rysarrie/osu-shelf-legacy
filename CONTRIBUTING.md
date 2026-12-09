@@ -6,10 +6,10 @@ osu-shelf is a one-person hobby project, and help is welcome: bug reports, ideas
 
 | I want to… | Go here |
 |---|---|
-| Ask how something works | [Discussions, Q&A](https://github.com/DesireThings/osu-shelf/discussions/categories/q-a), or [Discord](https://discord.gg/qTFvdSM2f7) for a quick answer |
-| Report a bug | [A bug report](https://github.com/DesireThings/osu-shelf/issues/new/choose) |
-| Suggest a feature | [A feature request](https://github.com/DesireThings/osu-shelf/issues/new/choose), or [Discussions, Ideas](https://github.com/DesireThings/osu-shelf/discussions/categories/ideas) if it's still half-formed |
-| Report a security problem | [The private report form](https://github.com/DesireThings/osu-shelf/security/advisories/new), never a public issue (see [SECURITY.md](SECURITY.md)) |
+| Ask how something works | [Discussions, Q&A](https://github.com/Rysarrie/osu-shelf-legacy/discussions/categories/q-a), or [Discord](https://discord.gg/qTFvdSM2f7) for a quick answer |
+| Report a bug | [A bug report](https://github.com/Rysarrie/osu-shelf-legacy/issues/new/choose) |
+| Suggest a feature | [A feature request](https://github.com/Rysarrie/osu-shelf-legacy/issues/new/choose), or [Discussions, Ideas](https://github.com/Rysarrie/osu-shelf-legacy/discussions/categories/ideas) if it's still half-formed |
+| Report a security problem | [The private report form](https://github.com/Rysarrie/osu-shelf-legacy/security/advisories/new), never a public issue (see [SECURITY.md](SECURITY.md)) |
 | Report someone's behaviour | A private ticket on Discord (see the [Code of Conduct](CODE_OF_CONDUCT.md)) |
 
 Issues are for bugs and concrete feature requests. Questions go in Discussions or on Discord, so the issue list stays useful.
@@ -32,7 +32,7 @@ cargo test -p osu-shelf-gui --all-features
 cargo test --manifest-path osu-downloader/Cargo.toml --all-features
 ```
 
-If you touched `gui/`, also run `pnpm check` and `pnpm build` inside it. The Rust version is pinned in `rust-toolchain.toml`, and the lowest supported one is the `rust-version` in `Cargo.toml`. A build needs CMake and a C++17 compiler too (see the [Installation page](https://github.com/DesireThings/osu-shelf/wiki/Installation)).
+If you touched `gui/`, also run `pnpm check` and `pnpm build` inside it. The Rust version is pinned in `rust-toolchain.toml`, and the lowest supported one is the `rust-version` in `Cargo.toml`. A build needs CMake and a C++17 compiler too (see the [Installation page](https://github.com/Rysarrie/osu-shelf-legacy/wiki/Installation)).
 
 A good pull request:
 
@@ -49,7 +49,7 @@ osu-shelf is licensed under GPL-3.0-or-later, and the bundled `osu-downloader/` 
 
 ## Who's who
 
-The project is run by DesireThings. On Discord that's `desire_things` (nickname Remi). This is so you know who's who, not a way to contact anyone: bugs go in issues, questions in Discussions or Discord, and conduct reports in a ticket.
+The project is run by Rysarrie. On Discord that's `rysarrie` (nickname Rysarrie). This is so you know who's who, not a way to contact anyone: bugs go in issues, questions in Discussions or Discord, and conduct reports in a ticket.
 
 ## Conduct
 

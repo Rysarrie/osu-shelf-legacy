@@ -57,7 +57,7 @@ const THEME_MODE_LABELS: &[&str] = &["full", "compatible"];
 /// narrow terminal clips only the tail.
 const LEGAL_NOTICE: [&str; 2] = [
     "GPL-3.0-or-later, NO WARRANTY: free to share and change",
-    "licence text: osu-shelf --licences · github.com/DesireThings/osu-shelf",
+    "licence text: osu-shelf --licences · github.com/Rysarrie/osu-shelf-legacy",
 ];
 
 const LOG_LEVELS: &[&str] = &["error", "warn", "info", "debug", "trace"];

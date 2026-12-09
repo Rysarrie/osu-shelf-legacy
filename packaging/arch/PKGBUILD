@@ -4,7 +4,7 @@ pkgver=0.6.0
 pkgrel=1
 pkgdesc='Download osu!collector collections and import them into osu! (GUI and TUI)'
 arch=('x86_64')
-url='https://github.com/DesireThings/osu-shelf'
+url='https://github.com/Rysarrie/osu-shelf-legacy'
 license=('GPL-3.0-or-later')
 # With LTO enabled, makepkg passes -flto to the C/C++ compilers; the GCC
 # bitcode objects in realm-core's and aws-lc's static archives then cannot be
